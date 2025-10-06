@@ -1,0 +1,23 @@
+# Copy/paste these prompts into Blackbox (or your terminal) after extracting and cd'ing into the project root.
+
+## 1) Create and activate virtual env (Linux/macOS)
+python3 -m venv venv
+source venv/bin/activate
+
+## 2) Install requirements
+pip install -r requirements.txt
+
+## 3) Run migrations and start dev server
+python manage.py migrate
+python manage.py runserver 0.0.0.0:8000
+
+# If Blackbox is used as an AI assistant and you need it to run the server, you can say:
+# "Run the following commands in the project root:
+# python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
+
+# For Windows (PowerShell)
+python -m venv venv
+venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver

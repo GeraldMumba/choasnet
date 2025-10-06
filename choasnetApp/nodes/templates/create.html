@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Create Your Node</h2>
+  <form method="POST">
+    {% csrf_token %}
+    <div class="mb-3"><input class="form-control" name="title" placeholder="Node Title" required></div>
+    <div class="mb-3"><textarea class="form-control" name="content" rows="6" placeholder="Enter your message..."></textarea></div>
+    <div class="mb-3"><label>Pick a color</label><input class="form-control form-control-color" type="color" name="color" value="#0f0f0f"></div>
+    <button class="btn btn-primary" type="submit">Create Node</button>
+  </form>
+{% endblock %}

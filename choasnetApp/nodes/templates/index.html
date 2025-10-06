@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1 class="display-6">🌐 Welcome to the Last Internet Standing</h1>
+  <p class="lead">A chaotic, half-broken network of pages hosted by survivors.</p>
+  <div class="mb-3">
+    <button onclick="window.location='/random/'" class="btn btn-warning">🌐 Visit Random Node</button>
+    <a class="btn btn-success" href="/create/">⚙️ Create Your Own Page</a>
+  </div>
+  <div class="row">
+    <div class="col-md-8">
+      <h4>Surviving Nodes</h4>
+      <ul class="list-group">
+      {% for node in nodes %}
+        <li class="list-group-item bg-secondary"><a class="text-white" href="{% url 'view_node' node.id %}">{{ node.title }}</a> <small class="text-muted">— {{ node.created_at|date:'Y-m-d H:i' }}</small></li>
+      {% empty %}
+        <li class="list-group-item bg-secondary">No surviving nodes yet. Create one!</li>
+      {% endfor %}
+      </ul>
+    </div>
+    <div class="col-md-4">
+      <h5>System Messages</h5>
+      <ul class="list-group">
+        {% for m in messages %}
+          <li class="list-group-item bg-dark text-warning">{{ m }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+{% endblock %}

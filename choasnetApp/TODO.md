@@ -1,0 +1,5 @@
+- [x] Set up Python virtual environment in choasnetApp directory
+- [x] Activate virtual environment and install dependencies from requirements.txt
+- [x] Run Django migrations
+- [x] Run Django check command to verify no errors
+- [ ] Run Django development server

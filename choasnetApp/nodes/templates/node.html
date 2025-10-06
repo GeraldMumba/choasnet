@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="p-4" style="border-radius:10px; background: {{ node.color }};">
+    <h2>{{ node.title }}</h2>
+    <p>{{ node.content|linebreaksbr }}</p>
+    <p class="text-muted"><small>Created at {{ node.created_at }}</small></p>
+    <a class="btn btn-warning" href="/random/">Visit Another Node</a>
+  </div>
+{% endblock %}

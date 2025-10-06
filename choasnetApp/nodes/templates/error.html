@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="alert alert-danger">
+    <h3>🚨 Connection Failed 🚨</h3>
+    <p>{{ reason }}</p>
+    <p>Try refreshing or maybe bring an offering to the router.</p>
+    <a class="btn btn-secondary" href="/">Back to Home</a>
+  </div>
+{% endblock %}
